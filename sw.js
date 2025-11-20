@@ -8,6 +8,7 @@ const urlsToCache = [
   '/album-2.jpg',
   '/album-3.jpg',
   '/album-4.jpg',
+  '/logo.png',
   '/favicon.ico',
   '/placeholder.svg'
 ];

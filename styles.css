@@ -125,6 +125,21 @@ body {
     color: var(--color-foreground);
 }
 
+.hamburger-menu {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--color-foreground);
+    cursor: pointer;
+    padding: 8px;
+    margin-left: auto;
+}
+
+.hamburger-menu svg {
+    width: 24px;
+    height: 24px;
+}
+
 .main-nav, .secondary-nav {
     display: flex;
     flex-direction: column;
@@ -156,6 +171,38 @@ body {
 .nav-item.active {
     background: rgba(25, 138, 0, 0.1);
     color: var(--color-primary);
+}
+
+.nav-item.has-submenu {
+    position: relative;
+}
+
+.nav-item.has-submenu.active .submenu-arrow {
+    transform: rotate(90deg);
+}
+
+.submenu-arrow {
+    margin-left: auto;
+    width: 16px;
+    height: 16px;
+    transition: transform 0.2s ease;
+}
+
+.submenu {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    padding-left: 24px;
+    margin-top: 4px;
+}
+
+.submenu.active {
+    display: flex;
+}
+
+.submenu-item {
+    font-size: 13px;
+    padding: 8px 12px;
 }
 
 .nav-icon {
@@ -552,12 +599,8 @@ body {
     background: var(--color-primary);
     border-radius: 50%;
     cursor: pointer;
-    opacity: 0;
-    transition: opacity 0.2s;
-}
-
-.progress-bar:hover::-webkit-slider-thumb {
     opacity: 1;
+    transition: opacity 0.2s;
 }
 
 .progress-bar::-moz-range-thumb {
@@ -567,12 +610,52 @@ body {
     border-radius: 50%;
     cursor: pointer;
     border: none;
-    opacity: 0;
+    opacity: 1;
     transition: opacity 0.2s;
 }
 
-.progress-bar:hover::-moz-range-thumb {
+/* Progress bar track styling to show progress */
+.progress-bar::-webkit-slider-runnable-track {
+    height: 4px;
+    background: linear-gradient(to right, var(--color-primary) 0%, var(--color-primary) var(--seek-before-width, 0%), var(--color-muted) var(--seek-before-width, 0%), var(--color-muted) 100%);
+    border-radius: 2px;
+}
+
+.progress-bar::-moz-range-track {
+    height: 4px;
+    background: linear-gradient(to right, var(--color-primary) 0%, var(--color-primary) var(--seek-before-width, 0%), var(--color-muted) var(--seek-before-width, 0%), var(--color-muted) 100%);
+    border-radius: 2px;
+}
+
+/* Update progress bar dynamically with JavaScript */
+.progress-bar {
+    background: var(--color-muted);
+    border-radius: 2px;
+    height: 4px;
+    outline: none;
+}
+
+.progress-bar::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 12px;
+    height: 12px;
+    background: var(--color-primary);
+    border-radius: 50%;
+    cursor: pointer;
     opacity: 1;
+    transition: opacity 0.2s;
+}
+
+.progress-bar::-moz-range-thumb {
+    width: 12px;
+    height: 12px;
+    background: var(--color-primary);
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+    opacity: 1;
+    transition: opacity 0.2s;
 }
 
 .progress-time {
@@ -795,6 +878,29 @@ body {
         border-bottom: 1px solid var(--color-border);
         overflow-x: auto;
         overflow-y: hidden;
+    }
+    
+    .hamburger-menu {
+        display: block;
+    }
+    
+    .main-nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: var(--glass-strong-bg);
+        backdrop-filter: blur(20px);
+        z-index: 100;
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+        display: none;
+    }
+    
+    .main-nav.active {
+        display: flex;
     }
     
     .sidebar-header {
@@ -1103,6 +1209,208 @@ body {
     color: var(--color-muted-foreground);
 }
 
+/* About Us Section */
+.about-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-hero {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+    padding: 48px;
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.about-hero-title {
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--color-foreground);
+    margin-bottom: 16px;
+}
+
+.about-hero-description {
+    font-size: 18px;
+    color: var(--color-muted-foreground);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-sections {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.about-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.3s;
+}
+
+.about-card:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-4px);
+}
+
+.about-card-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-foreground);
+    margin-bottom: 16px;
+}
+
+.about-card-content {
+    font-size: 16px;
+    color: var(--color-muted-foreground);
+    line-height: 1.6;
+}
+
+.about-card-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.about-card-list li {
+    font-size: 16px;
+    color: var(--color-muted-foreground);
+    padding: 8px 0;
+    position: relative;
+    padding-left: 24px;
+}
+
+.about-card-list li:before {
+    content: "•";
+    color: var(--color-primary);
+    position: absolute;
+    left: 0;
+    font-size: 24px;
+    line-height: 1;
+    top: 6px;
+}
+
+.about-team {
+    margin-bottom: 32px;
+    text-align: center;
+}
+
+.about-team-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--color-foreground);
+    margin-bottom: 16px;
+}
+
+.about-team-description {
+    font-size: 18px;
+    color: var(--color-muted-foreground);
+    max-width: 800px;
+    margin: 0 auto 32px;
+}
+
+.team-members {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 32px;
+}
+
+.team-member {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 12px;
+    padding: 32px 24px;
+    transition: all 0.3s;
+}
+
+.team-member:hover {
+    background: rgba(255, 255, 255, 0.08);
+    transform: translateY(-4px);
+}
+
+.team-member-avatar {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    padding: 20px;
+}
+
+.team-member-avatar svg {
+    width: 40px;
+    height: 40px;
+    color: var(--color-primary-foreground);
+}
+
+.team-member-name {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--color-foreground);
+    margin-bottom: 8px;
+}
+
+.team-member-role {
+    font-size: 16px;
+    color: var(--color-muted-foreground);
+    margin: 0;
+}
+
+.about-contact {
+    text-align: center;
+    padding: 32px;
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+}
+
+.about-contact-title {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--color-foreground);
+    margin-bottom: 16px;
+}
+
+.about-contact-description {
+    font-size: 18px;
+    color: var(--color-muted-foreground);
+    max-width: 800px;
+    margin: 0 auto 32px;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 18px;
+    color: var(--color-muted-foreground);
+}
+
+.contact-icon {
+    width: 24px;
+    height: 24px;
+    color: var(--color-primary);
+}
+
 /* Touch-friendly improvements */
 @media (hover: none) and (pointer: coarse) {
     .control-btn,
@@ -1116,5 +1424,156 @@ body {
     .play-btn {
         min-width: 56px;
         min-height: 56px;
+    }
+}
+
+/* Responsive styles for About Us section */
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 24px;
+    }
+    
+    .about-hero-title {
+        font-size: 28px;
+    }
+    
+    .about-hero-description {
+        font-size: 16px;
+    }
+    
+    .about-card-title {
+        font-size: 20px;
+    }
+    
+    .about-card-content {
+        font-size: 14px;
+    }
+    
+    .about-card-list li {
+        font-size: 14px;
+    }
+    
+    .about-team-title {
+        font-size: 28px;
+    }
+    
+    .about-team-description {
+        font-size: 16px;
+    }
+    
+    .team-member-name {
+        font-size: 18px;
+    }
+    
+    .team-member-role {
+        font-size: 14px;
+    }
+    
+    .about-contact {
+        padding: 24px 16px;
+    }
+    
+    .about-contact-title {
+        font-size: 28px;
+    }
+    
+    .about-contact-description {
+        font-size: 16px;
+    }
+    
+    .contact-item {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero {
+        padding: 16px;
+    }
+    
+    .about-hero-title {
+        font-size: 24px;
+    }
+    
+    .about-hero-description {
+        font-size: 14px;
+    }
+    
+    .about-sections {
+        gap: 16px;
+    }
+    
+    .about-card {
+        padding: 16px;
+    }
+    
+    .about-card-title {
+        font-size: 18px;
+    }
+    
+    .about-card-content {
+        font-size: 14px;
+    }
+    
+    .about-card-list li {
+        font-size: 14px;
+        padding: 6px 0;
+    }
+    
+    .about-team-title {
+        font-size: 24px;
+    }
+    
+    .about-team-description {
+        font-size: 14px;
+    }
+    
+    .team-members {
+        gap: 16px;
+    }
+    
+    .team-member {
+        padding: 24px 16px;
+    }
+    
+    .team-member-avatar {
+        width: 60px;
+        height: 60px;
+        padding: 15px;
+    }
+    
+    .team-member-avatar svg {
+        width: 30px;
+        height: 30px;
+    }
+    
+    .team-member-name {
+        font-size: 16px;
+    }
+    
+    .team-member-role {
+        font-size: 14px;
+    }
+    
+    .about-contact {
+        padding: 16px;
+    }
+    
+    .about-contact-title {
+        font-size: 24px;
+    }
+    
+    .about-contact-description {
+        font-size: 14px;
+    }
+    
+    .contact-item {
+        font-size: 14px;
+        gap: 8px;
+    }
+    
+    .contact-icon {
+        width: 20px;
+        height: 20px;
     }
 }

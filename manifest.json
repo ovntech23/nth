@@ -1,7 +1,7 @@
 {
-  "name": "Nthungulu.com - Zambezi Vibes",
+  "name": "Nthungulu.com",
   "short_name": "Nthungulu",
-  "description": "Modern music streaming app with the vibrant spirit of Zambia",
+  "description": "Our Sound, Our Voice, Our culture and Our Heritage",
   "start_url": "/index.html",
   "display": "standalone",
   "background_color": "#121212",

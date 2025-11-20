@@ -1,3 +1,67 @@
+// Sponsored Playlist Data - App admin can add songs here
+const sponsoredPlaylists = {
+    zanaco: [
+        {
+            id: 101,
+            title: "Zanaco Success Story",
+            artist: "Zanaco Choir",
+            album: "Banking with Zanaco",
+            duration: "4:20",
+            cover: "album-1.jpg",
+            url: "" // Add your song URL here
+        },
+        {
+            id: 102,
+            title: "Financial Freedom",
+            artist: "Zanaco Band",
+            album: "Banking with Zanaco",
+            duration: "3:45",
+            cover: "album-2.jpg",
+            url: "" // Add your song URL here
+        }
+    ],
+    zamtel: [
+        {
+            id: 201,
+            title: "Zamtel Connection",
+            artist: "Zamtel Sound",
+            album: "Connected",
+            duration: "3:30",
+            cover: "album-3.jpg",
+            url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FAboola%20Jesu%20Aboola%20by%20Sydney%20de%20Captain.mp3" // Add your song URL here
+        },
+        {
+            id: 202,
+            title: "Fast Internet Life",
+            artist: "Zamtel Band",
+            album: "Connected",
+            duration: "4:10",
+            cover: "album-4.jpg",
+            url: "" // Add your song URL here
+        }
+    ],
+    zesco: [
+        {
+            id: 301,
+            title: "Power of Zambia",
+            artist: "Zesco Choir",
+            album: "Electric Dreams",
+            duration: "5:15",
+            cover: "album-1.jpg",
+            url: "" // Add your song URL here
+        },
+        {
+            id: 302,
+            title: "Energy Flow",
+            artist: "Zesco Band",
+            album: "Electric Dreams",
+            duration: "3:55",
+            cover: "album-2.jpg",
+            url: "" // Add your song URL here
+        }
+    ]
+};
+
 // Track Data - Add your song URLs here
 const tracks = [
     {
@@ -71,7 +135,386 @@ const tracks = [
         duration: "3:55",
         cover: "album-4.jpg",
         url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Joyce%20Nyrirongo%20Sebe%20Official%20Video.mp3" // Add your song URL here
+    },
+    {
+        id: 9,
+        title: "Bana Bandi",
+        artist: "Ackim Simukonda",
+        album: "Bana Bandi",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FAkim%20Simukonda%20Bana%20Bandi%20Zambian%20Legend%20Series.mp3" // Add your song URL here
+    },
+    {
+        id: 10,
+        title: "Aboola Jesu",
+        artist: "Sydeny De Captain",
+        album: "Aboola Jesu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FAboola%20Jesu%20Aboola%20by%20Sydney%20de%20Captain.mp3" // Add your song URL here
+    },
+    {
+        id: 11,
+        title: "Ni Maggie",
+        artist: "ALfred Kalusha",
+        album: "Alfred Kalusha",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FAlfred%20C.Kalusha%20Ni%20Maggie.mp3" // Add your song URL here
+    },
+    {
+        id: 12,
+        title: "Amalume",
+        artist: "Mulemena Boys",
+        album: "Amalume",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FAmalume.mp3" // Add your song URL here
+    },
+    {
+        id: 13,
+        title: "Munise Munise",
+        artist: "Amayange",
+        album: "Munise Munise",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FAmayenge%20Munise%20Munise.mp3" // Add your song URL here
+    },
+    {
+        id: 14,
+        title: "Bbaala Ng'ombe",
+        artist: "Smokey Haangala",
+        album: "Bbaala Ng'ombe",
+        duration: "4:40",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FBbla%20Ngombe%20Smokey%20Haangala.mp3" // Add your song URL here
+    },
+    {
+        id: 15,
+        title: "Chipondo Chandi",
+        artist: "Ackim Simukonda",
+        album: "Chipondo Chandi",
+        duration: "4:30",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FChipondo%20Chandi%20Ackim%20Simukonda%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 16,
+        title: "Nona Ndong u",
+        artist: "Jeska",
+        album: "Jeska",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/nthungulu2%2FJeska%20Nona%20Ndong%20u%20Official.mp3" // Add your song URL here
+    },
+    {
+        id: 17,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 18,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 19,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 20,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 21,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 22,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 23,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 24,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 25,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 26,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 27,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 28,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 29,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 30,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 31,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 32,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 33,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 34,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 35,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 36,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 37,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 38,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 39,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 40,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 41,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 42,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 43,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 44,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 45,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 46,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 47,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 48,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
+    },
+    {
+        id: 49,
+        title: "Nsakwa Ya Ba Kaonde",
+        artist: "Masasu Band",
+        album: "Masasu",
+        duration: "3:22",
+        cover: "album-2.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/MASASU%20BAND%20NSANKWA%20YA%20BA%20KAONDE.mp3" // Add your song URL here
+    },
+    {
+        id: 50,
+        title: "Dziko La Mulungu",
+        artist: "Masiye Band",
+        album: "Dziko La Mulungu",
+        duration: "4:18",
+        cover: "album-3.jpg",
+        url: "https://nthungulumusic.us-southeast-1.linodeobjects.com/Masiye%20Band%20Dziko%20La%20Mulungu%20Zambian%20Music.mp3" // Add your song URL here
     }
+    
 ];
 
 // HTML5 Audio Element
@@ -376,12 +819,8 @@ function handleTrackEnd() {
     } else if (repeatMode === 'all' || isShuffled) {
         nextTrack();
     } else {
-        const currentIndex = tracks.findIndex(t => t.id === currentTrack.id);
-        if (currentIndex < tracks.length - 1) {
-            nextTrack();
-        } else {
-            pause();
-        }
+        // Always play next track, looping back to first after last
+        nextTrack();
     }
 }
 
@@ -470,6 +909,55 @@ function updateVolumeUI() {
     }
 }
 
+// Render Sponsored Playlist
+function renderSponsoredPlaylist(sponsor) {
+    // Create a new section for the sponsored playlist
+    const sectionId = `${sponsor}PlaylistSection`;
+    let section = document.getElementById(sectionId);
+    
+    // If section doesn't exist, create it
+    if (!section) {
+        section = document.createElement('div');
+        section.id = sectionId;
+        section.className = 'content-section';
+        document.querySelector('.content-inner').appendChild(section);
+    }
+    
+    // Set the content for the sponsored playlist
+    const sponsorName = sponsor.charAt(0).toUpperCase() + sponsor.slice(1);
+    section.innerHTML = `
+        <h1 class="section-title">${sponsorName} Sponsored Playlist</h1>
+        <div class="all-tracks">
+            <div class="section-header">
+                <h2 class="section-title">Featured Content</h2>
+            </div>
+            <div class="track-list">
+                <div class="track-item">
+                    <div class="track-info">
+                        <h4 class="track-title">${sponsorName} - Featured Content</h4>
+                        <p class="track-artist">Sponsored content from ${sponsorName}</p>
+                    </div>
+                </div>
+                <div class="track-item">
+                    <div class="track-info">
+                        <h4 class="track-title">${sponsorName} - Special Promotion</h4>
+                        <p class="track-artist">Exclusive content for our listeners</p>
+                    </div>
+                </div>
+                <div class="track-item">
+                    <div class="track-info">
+                        <h4 class="track-title">${sponsorName} - Premium Offer</h4>
+                        <p class="track-artist">Check out our latest services</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    `;
+    
+    // Switch to this section
+    switchSection(`${sponsor}Playlist`);
+}
+
 // Setup Event Listeners
 function setupEventListeners() {
     // Audio Event Listeners
@@ -493,6 +981,7 @@ function setupEventListeners() {
         if (audio.duration && currentTrack && currentTrack.url) {
             progress = (audio.currentTime / audio.duration) * 100;
             progressBar.value = progress;
+            updateProgressBarStyle();
             updateCurrentTimeFromAudio();
         }
     });
@@ -564,6 +1053,48 @@ function setupEventListeners() {
         });
     });
     
+    // Sponsored Playlists button
+    const sponsoredPlaylistsBtn = document.getElementById('sponsoredPlaylistsBtn');
+    const sponsoredSubmenu = document.getElementById('sponsoredSubmenu');
+    
+    if (sponsoredPlaylistsBtn) {
+        sponsoredPlaylistsBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            sponsoredPlaylistsBtn.classList.toggle('active');
+            sponsoredSubmenu.classList.toggle('active');
+        });
+    }
+    
+    // Sponsored submenu items
+    document.querySelectorAll('.submenu-item[data-sponsor]').forEach(item => {
+        item.addEventListener('click', () => {
+            const sponsor = item.dataset.sponsor;
+            renderSponsoredPlaylist(sponsor);
+            
+            // Close submenu
+            sponsoredPlaylistsBtn.classList.remove('active');
+            sponsoredSubmenu.classList.remove('active');
+        });
+    });
+    
+    // Close submenu when clicking elsewhere
+    document.addEventListener('click', (e) => {
+        if (sponsoredSubmenu.classList.contains('active') && 
+            !sponsoredPlaylistsBtn.contains(e.target) && 
+            !sponsoredSubmenu.contains(e.target)) {
+            sponsoredPlaylistsBtn.classList.remove('active');
+            sponsoredSubmenu.classList.remove('active');
+        }
+    });
+    
+    // Radio button
+    const radioBtn = document.getElementById('radioBtn');
+    if (radioBtn) {
+        radioBtn.addEventListener('click', () => {
+            window.open('https://weradio.live', '_blank');
+        });
+    }
+    
     // Search Input
     const searchInput = document.getElementById('searchInput');
     if (searchInput) {
@@ -576,6 +1107,12 @@ function setupEventListeners() {
     const likeBtn = document.getElementById('likeBtn');
     if (likeBtn) {
         likeBtn.addEventListener('click', toggleLikeSong);
+    }
+    
+    // Share Button
+    const shareBtn = document.getElementById('shareBtn');
+    if (shareBtn) {
+        shareBtn.addEventListener('click', shareSong);
     }
     
     // Secondary Navigation (Create Playlist, Liked Songs)
@@ -668,8 +1205,20 @@ function switchSection(section) {
     const sectionMap = {
         'home': 'homeSection',
         'search': 'searchSection',
-        'library': 'librarySection'
+        'library': 'librarySection',
+        'about us': 'aboutUsSection'
     };
+    
+    // Handle sponsored playlist sections
+    if (section.endsWith('Playlist')) {
+        const sponsor = section.replace('Playlist', '');
+        const sectionId = `${sponsor}PlaylistSection`;
+        const targetSection = document.getElementById(sectionId);
+        if (targetSection) {
+            targetSection.classList.add('active');
+            return;
+        }
+    }
     
     const targetSection = document.getElementById(sectionMap[section]);
     if (targetSection) {
@@ -924,6 +1473,51 @@ function handleLikedSongs() {
     showNotification(`Showing ${likedTracks.length} liked song${likedTracks.length !== 1 ? 's' : ''}`);
 }
 
+// Share Song
+function shareSong() {
+    if (!currentTrack) {
+        showNotification('No track selected to share');
+        return;
+    }
+    
+    const shareData = {
+        title: currentTrack.title,
+        text: `Check out "${currentTrack.title}" by ${currentTrack.artist} on Nthungulu.com`,
+        url: window.location.href
+    };
+    
+    if (navigator.share) {
+        navigator.share(shareData)
+            .then(() => console.log('Shared successfully'))
+            .catch((error) => {
+                console.log('Error sharing:', error);
+                copyToClipboard(shareData.url);
+            });
+    } else {
+        copyToClipboard(shareData.url);
+    }
+}
+
+// Copy to clipboard function
+function copyToClipboard(text) {
+    const textarea = document.createElement('textarea');
+    textarea.value = text;
+    document.body.appendChild(textarea);
+    textarea.select();
+    document.execCommand('copy');
+    document.body.removeChild(textarea);
+    showNotification('Link copied to clipboard!');
+}
+
+// Update progress bar style dynamically
+function updateProgressBarStyle() {
+    const progressBar = document.getElementById('progressBar');
+    if (progressBar) {
+        const value = (progressBar.value / progressBar.max) * 100;
+        progressBar.style.setProperty('--seek-before-width', `${value}%`);
+    }
+}
+
 // Show Notification
 function showNotification(message) {
     // Create notification element if it doesn't exist
@@ -1017,5 +1611,26 @@ if ('serviceWorker' in navigator) {
     });
 }
 
-// Initialize the app
-init();
+// Hamburger menu functionality
+document.addEventListener('DOMContentLoaded', () => {
+    const hamburgerMenu = document.getElementById('hamburgerMenu');
+    const mainNav = document.getElementById('mainNav');
+    
+    if (hamburgerMenu && mainNav) {
+        hamburgerMenu.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+        });
+        
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            if (mainNav.classList.contains('active') && 
+                !mainNav.contains(e.target) && 
+                e.target !== hamburgerMenu) {
+                mainNav.classList.remove('active');
+            }
+        });
+    }
+    
+    // Initialize the app
+    init();
+});

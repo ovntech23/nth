@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
-    <title>Nthungulu.com - Sound of our culture and heritage</title>
+    <title>Nthungulu.com - Our Sound, Our Voice, Our culture and Our Heritage</title>
     <meta name="description" content="Modern music streaming app with the vibrant spirit of Zambia">
     
     <!-- PWA Meta Tags -->
@@ -36,9 +36,16 @@
                     <img src="logo.png" alt="Nthungulu Logo" class="logo-image">
                 </div>
                 <h1 class="logo-text">Nthungulu.com</h1>
+                <button class="hamburger-menu" id="hamburgerMenu">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </button>
             </div>
 
-            <nav class="main-nav">
+            <nav class="main-nav" id="mainNav">
                 <button class="nav-item active" data-section="home">
                     <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
@@ -53,6 +60,14 @@
                     </svg>
                     Search
                 </button>
+                 <button class="nav-item active" data-section="about us">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"></circle>
+                        <line x1="12" y1="16" x2="12" y2="12"></line>
+                        <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                    </svg>
+                    About Us
+                </button>
                 <button class="nav-item" data-section="library">
                     <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                         <path d="m16 6 4 14"></path>
@@ -62,6 +77,53 @@
                     </svg>
                     Your Library
                 </button>
+                <button class="nav-item" id="radioBtn">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M2 11a17.5 17.5 0 0 1 20 0"></path>
+                        <path d="M2 15a13.5 13.5 0 0 1 20 0"></path>
+                        <circle cx="12" cy="8" r="2"></circle>
+                        <circle cx="12" cy="12" r="2"></circle>
+                        <circle cx="12" cy="16" r="2"></circle>
+                    </svg>
+                    Radio
+                </button>
+                <button class="nav-item has-submenu" id="sponsoredPlaylistsBtn">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        <path d="M16 2v4M8 2v4"></path>
+                        <path d="M3 10h18"></path>
+                    </svg>
+                    Sponsored Playlists
+                    <svg class="submenu-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="9 18 15 12 9 6"></polyline>
+                    </svg>
+                </button>
+                <div class="submenu" id="sponsoredSubmenu">
+                    <button class="nav-item submenu-item" data-sponsor="zanaco">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg>
+                        Zanaco
+                    </button>
+                    <button class="nav-item submenu-item" data-sponsor="zamtel">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg>
+                        Zamtel
+                    </button>
+                    <button class="nav-item submenu-item" data-sponsor="zesco">
+                        <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                            <line x1="3" y1="9" x2="21" y2="9"></line>
+                            <line x1="9" y1="21" x2="9" y2="9"></line>
+                        </svg>
+                        Zesco
+                    </button>
+                </div>
             </nav>
 
             <div class="sidebar-divider"></div>
@@ -166,6 +228,100 @@
                             </section>
                         </div>
                     </div>
+                    
+                    <!-- About Us Section -->
+                    <div id="aboutUsSection" class="content-section">
+                        <h1 class="section-title">About Us</h1>
+                        <div class="about-content">
+                            <div class="about-hero">
+                                <div class="about-hero-content">
+                                    <h2 class="about-hero-title">Our Story</h2>
+                                    <p class="about-hero-description">Nthungulu.com is dedicated to celebrating and preserving Zambian music and culture through our digital platform.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="about-sections">
+                                <div class="about-card">
+                                    <h3 class="about-card-title">Our Mission</h3>
+                                    <p class="about-card-content">To provide a platform that showcases the rich musical heritage of Zambia, connecting artists with audiences both locally and globally.</p>
+                                </div>
+                                
+                                <div class="about-card">
+                                    <h3 class="about-card-title">Our Vision</h3>
+                                    <p class="about-card-content">To become the leading digital music platform for Zambian artists, fostering creativity and cultural exchange through music.</p>
+                                </div>
+                                
+                                <div class="about-card">
+                                    <h3 class="about-card-title">Our Values</h3>
+                                    <ul class="about-card-list">
+                                        <li>Cultural Preservation</li>
+                                        <li>Artist Empowerment</li>
+                                        <li>Community Engagement</li>
+                                        <li>Innovation and Excellence</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            
+                            <div class="about-team">
+                                <h3 class="about-team-title">Meet Our Team</h3>
+                                <p class="about-team-description">We are a passionate group of music lovers and tech enthusiasts dedicated to promoting Zambian music.</p>
+                                <div class="team-members">
+                                    <div class="team-member">
+                                        <div class="team-member-avatar">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                                <circle cx="12" cy="7" r="4"></circle>
+                                            </svg>
+                                        </div>
+                                        <h4 class="team-member-name">Ovine Nyalazi</h4>
+                                        <p class="team-member-role">Founder & CEO</p>
+                                    </div>
+                                    
+                                    <div class="team-member">
+                                        <div class="team-member-avatar">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                                <circle cx="12" cy="7" r="4"></circle>
+                                            </svg>
+                                        </div>
+                                        <h4 class="team-member-name">Victor Nyalazi</h4>
+                                        <p class="team-member-role">Music Director</p>
+                                    </div>
+                                    
+                                    <div class="team-member">
+                                        <div class="team-member-avatar">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                                <circle cx="12" cy="7" r="4"></circle>
+                                            </svg>
+                                        </div>
+                                        <h4 class="team-member-name">Ovine Nyalazi</h4>
+                                        <p class="team-member-role">Lead Developer</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="about-contact">
+                                <h3 class="about-contact-title">Get In Touch</h3>
+                                <p class="about-contact-description">Have questions or feedback? We'd love to hear from you!</p>
+                                <div class="contact-info">
+                                    <div class="contact-item">
+                                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                            <polyline points="22,6 12,13 2,6"></polyline>
+                                        </svg>
+                                        <span class="contact-text">info@nthungulu.com</span>
+                                    </div>
+                                    <div class="contact-item">
+                                        <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                        </svg>
+                                        <span class="contact-text">+260 977 450 222</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </main>
@@ -195,6 +351,15 @@
                     </svg>
                     <svg class="heart-filled hidden" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2">
                         <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path>
+                    </svg>
+                </button>
+                <button class="control-btn" id="shareBtn" title="Share">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="18" cy="5" r="3"></circle>
+                        <circle cx="6" cy="12" r="3"></circle>
+                        <circle cx="18" cy="19" r="3"></circle>
+                        <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                        <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
                     </svg>
                 </button>
             </div>
